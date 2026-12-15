@@ -1,0 +1,19 @@
+import Behrend4cTorus
+
+#print axioms Behrend4cTorus.CarryExclusion.lemma1_surplus_identity
+#print axioms Behrend4cTorus.CarryExclusion.lemma1_no_high_branch
+#print axioms Behrend4cTorus.CarryExclusion.lemma2_midpoint_carry
+#print axioms Behrend4cTorus.CarryExclusion.lemma3_height_gap_pos
+#print axioms Behrend4cTorus.Behrend4cNewRecord.beats_all_prior_records
+#print axioms Behrend4cTorus.Behrend4cNewRecord.geometry_and_concavity_verified
+#print axioms Behrend4cTorus.Behrend4cNewRecord.zInvLam_exact
+#print axioms Behrend4cTorus.Behrend4cNewRecord.lnInvLam_tail_denom_ok
+#print axioms Behrend4cTorus.Behrend4cNewRecord.new_behrend_4c_world_record_2_505332603
+#print axioms Behrend4cTorus.BregmanAndTorus.bregman_uniform_zero_hessian_trap
+#print axioms Behrend4cTorus.BregmanAndTorus.entropy_hessian_strictly_pos
+#print axioms Behrend4cTorus.BregmanAndTorus.carry_4ap_double_neg_impossible
+#print axioms Behrend4cTorus.BregmanAndTorus.carry_4ap_neg_zero_ceiling_5_6
+#print axioms Behrend4cTorus.BregmanAndTorus.carry_4ap_zero_zero_height
+#print axioms Behrend4cTorus.BregmanAndTorus.lp_sphere_scaling_invariance
+#print axioms Behrend4cTorus.BregmanAndTorus.half_interval_midpoint_reducible
+#print axioms Behrend4cTorus.BregmanAndTorus.reducible_1d_upper_bound

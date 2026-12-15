@@ -1,0 +1,19 @@
+{
+  "schema_version": "palomar-comparator-0.4",
+  "package": "Behrend4cTorus",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "challenge": "lean/Challenge.lean",
+  "solution": "lean/Solution.lean",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbid_sorry": true,
+  "forbid_native_decide": true,
+  "forbid_custom_axioms": true,
+  "targets": [
+    "Challenge.new_behrend_4c_world_record",
+    "Challenge.bregman_trap_and_reducible_torus"
+  ]
+}

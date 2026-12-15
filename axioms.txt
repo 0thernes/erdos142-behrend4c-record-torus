@@ -1,0 +1,25 @@
+'Behrend4cTorus.CarryExclusion.lemma1_surplus_identity' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.CarryExclusion.lemma1_no_high_branch' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.CarryExclusion.lemma2_midpoint_carry' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.CarryExclusion.lemma3_height_gap_pos' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.Behrend4cNewRecord.beats_all_prior_records' does not depend on any axioms
+'Behrend4cTorus.Behrend4cNewRecord.geometry_and_concavity_verified' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.Behrend4cNewRecord.zInvLam_exact' does not depend on any axioms
+'Behrend4cTorus.Behrend4cNewRecord.lnInvLam_tail_denom_ok' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.Behrend4cNewRecord.new_behrend_4c_world_record_2_505332603' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.bregman_uniform_zero_hessian_trap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.entropy_hessian_strictly_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.carry_4ap_double_neg_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.carry_4ap_neg_zero_ceiling_5_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.carry_4ap_zero_zero_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.lp_sphere_scaling_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.half_interval_midpoint_reducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.reducible_1d_upper_bound' depends on axioms: [propext, Quot.sound]

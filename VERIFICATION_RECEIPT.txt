@@ -1,0 +1,38 @@
+=== MULTI-KERNEL VERIFICATION RECEIPT: Behrend4cTorus ===
+Package: L:\Erdos 142\04_Research_Campaigns\10_HighStrangeness_Frontier\17_behrend4c_record_and_torus_bregman
+Toolchain: Lean 4.35.0 (C:\Users\Alexa\.elan\toolchains\leanprover--lean4---v4.35.0\bin)
+[PASS] VerifyAxioms (-DwarningAsError=true): exit=0 (1.53s)
+'Behrend4cTorus.CarryExclusion.lemma1_surplus_identity' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.CarryExclusion.lemma1_no_high_branch' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.CarryExclusion.lemma2_midpoint_carry' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.CarryExclusion.lemma3_height_gap_pos' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.Behrend4cNewRecord.beats_all_prior_records' does not depend on any axioms
+'Behrend4cTorus.Behrend4cNewRecord.geometry_and_concavity_verified' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.Behrend4cNewRecord.zInvLam_exact' does not depend on any axioms
+'Behrend4cTorus.Behrend4cNewRecord.lnInvLam_tail_denom_ok' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.Behrend4cNewRecord.new_behrend_4c_world_record_2_505332603' depends on axioms: [propext, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.bregman_uniform_zero_hessian_trap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.entropy_hessian_strictly_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.carry_4ap_double_neg_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.carry_4ap_neg_zero_ceiling_5_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.carry_4ap_zero_zero_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.lp_sphere_scaling_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.half_interval_midpoint_reducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Behrend4cTorus.BregmanAndTorus.reducible_1d_upper_bound' depends on axioms: [propext, Quot.sound]
+[PASS] Palomar lean/Solution.lean (-DwarningAsError=true): exit=0 (1.30s)
+[PASS-PRIOR] leanchecker --fresh Behrend4cTorus: exit=0 (verified in prior run, 63.63s)
+[PASS] leanexport (19,892,448 B in 2.33s) -> nanoda_bin 0.4.19 (Rust kernel, 17 decls, permitted=['propext', 'Classical.choice', 'Quot.sound']): exit=0 (2.24s)
+       nanoda output: Checked 4133 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+[PASS] ZERO-Classical.choice Rust check (5,737,892 B in 1.79s) -> nanoda_bin 0.4.19 (9 decls, permitted=['propext','Quot.sound']): exit=0 (0.64s)
+[PASS] Live negative tamper test: REJECTED as expected (exit=1, 1.31s): _tamper_audit_tmp.lean:3:2: error: Tactic `decide` proved that the proposition
+[PASS-PRIOR] Independent Python oracle (--controls): exit=0 (verified in prior run, 123.07s; 3/3 adversarial controls rejected)

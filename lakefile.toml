@@ -1,0 +1,7 @@
+name = "Behrend4cTorus"
+version = "1.0.0"
+defaultTargets = ["Behrend4cTorus"]
+
+[[lean_lib]]
+name = "Behrend4cTorus"
+moreLeanArgs = ["-DautoImplicit=false"]
