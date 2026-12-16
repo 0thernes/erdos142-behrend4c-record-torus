@@ -1,0 +1,35 @@
+{
+  "title": "A New Machine-Checked World Record for the Behrend 4c Reflected-Tower Constant (C_4c < 2.505332603, Zero Classical.choice), the Uniform-Measure Bregman Zero-Hessian Trap, 4-AP Carry Laws, and the Exact 1D Reducible Torus Law",
+  "upload_type": "software",
+  "description": "A New Machine-Checked World Record for the Behrend 4c Reflected-Tower Constant (C_4c < 2.505332603, Zero Classical.choice), the Uniform-Measure Bregman Zero-Hessian Trap, 4-AP Carry Laws, and the Exact 1D Reducible Torus Law. Standalone zero-Mathlib Lean 4.35.0 formalization (Behrend4cTorus, 17 kernel-audited main theorems covering Erdős Problem #142 High-Strangeness Anomalies #09, #20, #21, and #35), verified by Lean 4.35.0 (-DwarningAsError=true), official leanchecker --fresh, independent Rust kernel nanoda_bin 0.4.19, live false-proposition tamper rejection, independent non-Lean computational oracle, and automated Ubuntu GitHub Actions CI. Includes frozen AMS-LaTeX white paper PDF, clean arXiv source bundle, SHA-256 checksum manifest, DigiCert RFC 3161 TSA timestamp, and Software Heritage archival snapshot (swh:1:snp:429ec2bab9ab079214cd4c72de2008fae902d258). Authored by Alexander Stephen Donahue (ORCID: 0009-0006-8168-9648; Independent Researcher, Spokane, Washington, USA). Transparent AI-assistance disclosure: AI-assisted mathematical exploration, Lean 4 proof engineering, oracle scripting, and LaTeX typesetting were conducted under human mathematical direction and independent multi-kernel verification. Preprint (not peer reviewed); Erdős Problem #142 remains strictly OPEN. Dual-licensed: Apache-2.0 (Lean proofs, scripts, manifests) and CC-BY-4.0 (manuscripts, PDFs, documentation).",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Erdos Problem 142",
+    "additive combinatorics",
+    "arithmetic progressions",
+    "Lean 4",
+    "zero-Mathlib",
+    "formal verification",
+    "Behrend4cTorus"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/erdos142-behrend4c-record-torus",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://archive.softwareheritage.org/swh:1:snp:429ec2bab9ab079214cd4c72de2008fae902d258",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.1"
+}
